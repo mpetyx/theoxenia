@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261221T004400863683Z-observatory-cycle",
+  "pillar": "live",
+  "command": "python scripts/observatory.py --max-pairs 1",
+  "parameters": {
+    "mode": "scheduled",
+    "attempted": 0,
+    "new_runs": []
+  },
+  "inputs": [
+    {
+      "uri": "configs/queue.jsonl",
+      "sha256": "53af23be0342ee2c9112d6a3acee27dbb197a53cfac12b5668f8c3763a742bcc",
+      "size_bytes": 12377
+    },
+    {
+      "uri": "configs/live.yaml",
+      "sha256": "d4828f6a556b8526dada878946fc2226663ab3514111793ea40ad93b28064138",
+      "size_bytes": 1012
+    }
+  ],
+  "outputs": [
+    {
+      "path": "runs/20261221T004400863683Z-observatory-cycle/cycle.json",
+      "sha256": "4d6960fe8fafbcbdb86faed59714bd5c14c0c7075346b151966fe489b15e73d2",
+      "size_bytes": 454,
+      "media_type": null
+    },
+    {
+      "path": "runs/20261221T004400863683Z-observatory-cycle/manifest.json",
+      "sha256": null,
+      "size_bytes": null,
+      "media_type": null
+    }
+  ],
+  "git_sha": "aecee8b",
+  "package_version": "0.1.0",
+  "started_at": "2026-12-21T00:44:00.863683Z",
+  "finished_at": "2026-12-21T00:44:01.198530Z",
+  "outcome": "queue_complete",
+  "notes": [
+    "Scheduled archive processing; no new telescope observations or 24-hour acceptance."
+  ],
+  "experiment_id": "OBS-001",
+  "demo": false,
+  "mission_control": null
+}
