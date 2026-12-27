@@ -1,8 +1,8 @@
 {
   "mode": "scheduled",
   "state": "queue_complete",
-  "checked_at": "2026-12-26T22:26:16.376074Z",
-  "cycle_id": "20261226T222616035901Z-observatory-cycle",
+  "checked_at": "2026-12-27T06:34:02.920004Z",
+  "cycle_id": "20261227T063402496133Z-observatory-cycle",
   "queue_sha256": "53af23be0342ee2c9112d6a3acee27dbb197a53cfac12b5668f8c3763a742bcc",
   "queued_windows": 8,
   "completed_windows": 8,
